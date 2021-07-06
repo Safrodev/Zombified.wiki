@@ -7,7 +7,7 @@ The infernal zombie is a nether and fire themed zombie.
 * Crimson Forest
 * Warped Forest
 
-### Attacks
+### Abilities
 Sets the target on fire for a long amount of time
 
 ### Drops
