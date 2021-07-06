@@ -8,7 +8,7 @@ The arctic zombie is a frozen and snowy themed zombie.
 * Snowy Taiga
 * Ice Spikes
 
-### Attacks
+### Abilities
 Inflicts the player with an icy effect on their screen
 
 ### Drops
