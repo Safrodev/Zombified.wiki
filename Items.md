@@ -10,7 +10,7 @@ Can be eaten like Rotten Flesh but is safe to eat and will not give the Hunger d
 A crystal full of energy that can be used to craft an Energy Charge. It can also be used in machines from mods like Industrial Revolution and Modern Industrialization
 
 ### Flesh Hammer
-A weak hammer that can be crafting with 2 sticks and 3 of any flesh. It is similar to a gold sword but does more damaged to undead mobs.
+A weak hammer that can be crafting with 2 sticks and 3 of any flesh. It is similar to a gold sword but does more damage to undead mobs.
 
 ### Mud Clump
 Can be smelted into sulfur dust. Sulfur Dust can be used in a variety of other mods.
